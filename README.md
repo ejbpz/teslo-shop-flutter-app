@@ -1,7 +1,6 @@
 # Teslo Shop
 
-Teslo Shop is an administrative clothing e-commerce mobile app built with Flutter.
-The backend (NestJS API and PostgreSQL (both Dockerized)) is given [here](https://github.com/Klerith/flutter-backend-teslo).
+Teslo Shop is a clothing e-commerce web app built with Angular 19. The backend (NestJS API with Dockerized PostgreSQL) is available [here](https://github.com/Klerith/flutter-backend-teslo).
 
 ## 🧪 Features
 
@@ -36,4 +35,8 @@ flutter run
 - **Formz**
 
 ## 📜 License
-This project is open-source and available for learning and practice purposes. Feel free to fork, contribute, or explore it!
+
+This project is licensed under the MIT License.
+See the [`LICENSE`](LICENSE) file for details.
+
+Copyright © 2026 Eduardo José Brenes Pérez.
